@@ -1,6 +1,7 @@
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { ThemeControl } from './ThemeControl';
+import { themeBootstrap, themeKey } from '@/lib/theme';
 
 // Layout is verified in the browser; Vite cannot load Next's PostCSS config.
 vi.mock('./ThemeControl.module.css', () => ({
@@ -75,4 +76,28 @@ describe('ThemeControl', () => {
     });
     expect(document.documentElement.dataset.theme).toBe('light');
   });
+});
+
+it.each(['dark', 'light', 'system', 'invalid'])(
+  'hydrates the prepaint choice for %s and handles cross-tab clear',
+  (choice) => {
+    localStorage.setItem(themeKey, choice);
+    Function(themeBootstrap)();
+    const expected = choice === 'invalid' ? 'system' : choice;
+    expect(document.documentElement.dataset.theme).toBe(expected);
+    render(<ThemeControl />);
+    const select = screen.getByRole('combobox') as HTMLSelectElement;
+    expect(select.value).toBe(expected);
+    fireEvent(window, new StorageEvent('storage', { key: null }));
+    expect(select.value).toBe('system');
+    expect(document.documentElement.dataset.theme).toBe('system');
+  },
+);
+it('recovers from denied reads before first paint', () => {
+  document.documentElement.dataset.theme = 'light';
+  vi.spyOn(localStorage, 'getItem').mockImplementation(() => {
+    throw Error('Denied');
+  });
+  Function(themeBootstrap)();
+  expect(document.documentElement.dataset.theme).toBe('system');
 });

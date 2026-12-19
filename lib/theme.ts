@@ -1,2 +1,14 @@
-// Run before paint; CSS handles the system preference without a JS listener.
-export const themeBootstrap = `(function(){try{var t=localStorage.getItem('portfolio-theme');if(t==='light'||t==='dark'||t==='system')document.documentElement.dataset.theme=t;}catch(e){}})();`;
+export const themeKey = 'portfolio-theme';
+const preferences = ['system', 'light', 'dark'] as const;
+type Theme = (typeof preferences)[number];
+
+export function parseTheme(value: unknown): Theme {
+  return preferences.find((option) => option === value) ?? 'system';
+}
+
+// Inline only the closed preference list and key before hydration.
+export const themeBootstrap = `(function(){
+ var choices=${JSON.stringify(preferences)}, t;
+ try { t=localStorage.getItem('${themeKey}'); } catch {}
+ document.documentElement.dataset.theme=choices.includes(t)?t:choices[0];
+})();`;
