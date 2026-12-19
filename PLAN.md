@@ -38,7 +38,7 @@ Historical qualification — Isolated Node 22.14.0, original dependencies. Typec
 Consume the verified local DLS builds before shared control integration. No registry publishing. Dependency edges below follow data or component ownership. Independent stories can proceed separately once qualified. US-004 owns all combined behavior and recovery. Keep tests with features and protect the original business rules throughout.
 
 ### US-000 — Dependency baseline
-- [ ] Story complete
+- [x] Story complete
 - Priority: 0
 - Depends on: none
 - Requirements: FR-014 and consolidated proposal F. Tooling evidence above describes the original baseline. Approved A–F scope applies. Recheck the version matrix at launch.
@@ -47,9 +47,9 @@ Consume the verified local DLS builds before shared control integration. No regi
 - Review risk: High. Common runtime changes can invalidate every downstream check.
 
 #### Acceptance criteria
-- [ ] Target Node 26.15.1 with Bun 1.5.0. Audit the pettier declaration and test résumé print styling.
-- [ ] Compare the existing full gate against the pinned candidate in isolation before mixing in UI changes. Use the same safe fixtures, preserve strict checks and report pre-existing failures. For new packages use the scaffold smoke checks until the product gate exists.
-- [ ] Where applicable, regenerate only the native lock and verify a clean bun install --frozen-lockfile or npm ci in an isolated checkout. Check declared versus resolved versions, peer compatibility and the project checks listed below. Keep the upgrade independently reversible. No implicit engine, service or production changes.
+- [x] Target Node 26.15.1 with Bun 1.5.0. Audit the pettier declaration and test résumé print styling.
+- [x] Compare the existing full gate against the pinned candidate in isolation before mixing in UI changes. Use the same safe fixtures, preserve strict checks and report pre-existing failures. For new packages use the scaffold smoke checks until the product gate exists.
+- [x] Where applicable, regenerate only the native lock and verify a clean bun install --frozen-lockfile or npm ci in an isolated checkout. Check declared versus resolved versions, peer compatibility and the project checks listed below. Keep the upgrade independently reversible. No implicit engine, service or production changes.
 
 | Public package | Committed declaration or proposal | Proposed exact target |
 | --- | --- | --- |
@@ -91,7 +91,7 @@ Consume the verified local DLS builds before shared control integration. No regi
 
 
 ### US-001 — Workspace ownership
-- [ ] Story complete
+- [x] Story complete
 - Priority: 1
 - Depends on: US-000
 - Requirements: APP-001.1
@@ -100,12 +100,12 @@ Consume the verified local DLS builds before shared control integration. No regi
 - Review risk: Routine scoped interaction. Perform staged self-review.
 
 #### Acceptance criteria
-- [ ] Separate professional profile, portfolio and résumé content from layouts. Trace legacy navigation imports before retirement and give the active navigation one visibility owner.
-- [ ] Traverse home, project, back and résumé with keyboard and browser history. Verify section tracking, skip focus and direct URLs.
-- [ ] Add automated coverage for this fixture and run `bun run test`. Apply the rendered procedure for visible changes.
+- [x] Separate professional profile, portfolio and résumé content from layouts. Trace legacy navigation imports before retirement and give the active navigation one visibility owner.
+- [x] Traverse home, project, back and résumé with keyboard and browser history. Verify section tracking, skip focus and direct URLs.
+- [x] Add automated coverage for this fixture and run `bun run test`. Apply the rendered procedure for visible changes.
 
 ### US-002 — Theme preference
-- [ ] Story complete
+- [x] Story complete
 - Priority: 2
 - Depends on: US-000
 - Requirements: APP-001.2
@@ -114,12 +114,12 @@ Consume the verified local DLS builds before shared control integration. No regi
 - Review risk: Routine scoped interaction. Perform staged self-review.
 
 #### Acceptance criteria
-- [ ] Share preference parsing across pre-paint initialization and the selector. Preserve system fallback and cross-tab updates.
-- [ ] Change themes in another tab, reload with storage denied and check the initial theme against the hydrated control.
-- [ ] Add automated coverage for this fixture and run `bun run test`. Apply the rendered procedure for visible changes.
+- [x] Share preference parsing across pre-paint initialization and the selector. Preserve system fallback and cross-tab updates.
+- [x] Change themes in another tab, reload with storage denied and check the initial theme against the hydrated control.
+- [x] Add automated coverage for this fixture and run `bun run test`. Apply the rendered procedure for visible changes.
 
 ### US-003 — Readable portfolio
-- [ ] Story complete
+- [x] Story complete
 - Priority: 3
 - Depends on: US-000
 - Requirements: APP-001.3
@@ -128,12 +128,12 @@ Consume the verified local DLS builds before shared control integration. No regi
 - Review risk: Routine scoped interaction. Perform staged self-review.
 
 #### Acceptance criteria
-- [ ] Use shared focus and action styles selectively. Retain workspace identity, readable metadata, project imagery and print hierarchy.
-- [ ] Follow a long project title to the résumé at zoom and emulate print. Check headings, contact links and print content remain visible.
-- [ ] Add automated coverage for this fixture and run `bun run test`. Apply the rendered procedure for visible changes.
+- [x] Use shared focus and action styles selectively. Retain workspace identity, readable metadata, project imagery and print hierarchy.
+- [x] Follow a long project title to the résumé at zoom and emulate print. Check headings, contact links and print content remain visible.
+- [x] Add automated coverage for this fixture and run `bun run test`. Apply the rendered procedure for visible changes.
 
 ### US-004 — Integrated acceptance
-- [ ] Story complete
+- [x] Story complete
 - Priority: 4
 - Depends on: US-000, US-001, US-002, US-003
 - Requirements: APP-001.1–3, FR-014 and all listed FR and VR criteria
@@ -142,9 +142,9 @@ Consume the verified local DLS builds before shared control integration. No regi
 - Review risk: High due to shared contracts, state integrity or integration. Require independent staged review.
 
 #### Acceptance criteria
-- [ ] Verify all three scenarios end to end with the same candidate and applicable shared requirements. Preserve previous successful flows while exercising the documented failures.
-- [ ] app/globals.css moves .workspace-button up 3px on hover. Check flicker at the target boundary and focus geometry. Move only its face on fine pointers. Check muted 10–11px labels with fallback fonts and during theme changes. Repeat the source audit in the running product and assert the specified recovery and interface outcomes.
-- [ ] Run the full gate and rendered procedure below. Require independent integrated review against the confirmed base before scoped local delivery.
+- [x] Verify all three scenarios end to end with the same candidate and applicable shared requirements. Preserve previous successful flows while exercising the documented failures.
+- [x] app/globals.css moves .workspace-button up 3px on hover. Check flicker at the target boundary and focus geometry. Move only its face on fine pointers. Check muted 10–11px labels with fallback fonts and during theme changes. Repeat the source audit in the running product and assert the specified recovery and interface outcomes.
+- [x] Run the full gate and rendered procedure below. Require independent integrated review against the confirmed base before scoped local delivery.
 
 ## Verification and coverage
 
