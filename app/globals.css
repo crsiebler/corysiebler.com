@@ -271,6 +271,7 @@ summary {
   font-weight: 500;
   --dls-action: var(--workspace-accent);
   --dls-on-action: var(--workspace-button-text);
+  --dls-hover: var(--workspace-accent);
   --dls-focus: var(--workspace-accent);
 }
 .workspace-button > span {
