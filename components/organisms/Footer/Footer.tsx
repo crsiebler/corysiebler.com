@@ -2,13 +2,14 @@ import Link from 'next/link';
 import { CopyrightYear } from './CopyrightYear';
 import { githubUrl, linkedInUrl, xHandle, xUrl } from '@/constants/contact';
 
+const initialYear = new Date().getFullYear();
+
 export function Footer() {
   return (
     <footer className="workspace-footer">
       <p>
         <span>
-          © <CopyrightYear initialYear={new Date().getFullYear()} /> Cory
-          Siebler.
+          © <CopyrightYear initialYear={initialYear} /> Cory Siebler.
         </span>{' '}
         Built with care.
       </p>
