@@ -1,13 +1,12 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useSyncExternalStore } from 'react';
+
+const subscribe = () => () => {};
+const currentYear = () => new Date().getFullYear();
 
 export function CopyrightYear({ initialYear }: { initialYear: number }) {
-  const [year, setYear] = useState(initialYear);
-
-  useEffect(() => {
-    setYear(new Date().getFullYear());
-  }, []);
+  const year = useSyncExternalStore(subscribe, currentYear, () => initialYear);
 
   return <>{year}</>;
 }

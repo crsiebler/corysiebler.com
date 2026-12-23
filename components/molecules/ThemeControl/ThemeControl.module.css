@@ -7,7 +7,7 @@
   appearance: none;
   min-height: 40px;
   padding: 8px 38px 8px 12px;
-  border: 1px solid var(--workspace-line);
+  border: 1px solid var(--workspace-control);
   border-radius: 6px;
   background: var(--workspace-background);
   color: var(--workspace-muted);
