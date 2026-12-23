@@ -73,6 +73,8 @@ html {
   --workspace-text: #192c37;
   --workspace-muted: #52616d;
   --workspace-accent: #087866;
+  --workspace-hover: #075e52;
+  --workspace-control: #71837e;
   --workspace-line: #d7dfdc;
   --workspace-tint: #e6eeea;
   --workspace-glow: #b3d5c7;
@@ -86,6 +88,8 @@ html {
   --workspace-text: #e4ecf5;
   --workspace-muted: #a2b2c4;
   --workspace-accent: #79dec5;
+  --workspace-hover: #9beed9;
+  --workspace-control: #7894a2;
   --workspace-line: #293a4b;
   --workspace-tint: #1a353b;
   --workspace-glow: #204350;
@@ -100,6 +104,8 @@ html {
     --workspace-text: #e4ecf5;
     --workspace-muted: #a2b2c4;
     --workspace-accent: #79dec5;
+    --workspace-hover: #9beed9;
+    --workspace-control: #7894a2;
     --workspace-line: #293a4b;
     --workspace-tint: #1a353b;
     --workspace-glow: #204350;
@@ -271,7 +277,7 @@ summary {
   font-weight: 500;
   --dls-action: var(--workspace-accent);
   --dls-on-action: var(--workspace-button-text);
-  --dls-hover: var(--workspace-accent);
+  --dls-hover: var(--workspace-hover);
   --dls-focus: var(--workspace-accent);
 }
 .workspace-button > span {
@@ -410,6 +416,7 @@ summary {
 }
 @media (hover: hover) and (pointer: fine) {
   .workspace-button:hover:not(:disabled, [aria-disabled='true']) {
+    background: var(--workspace-hover);
     box-shadow: inset 0 0 0 2px currentColor;
     text-decoration: none;
   }
