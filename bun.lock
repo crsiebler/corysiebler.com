@@ -5,8 +5,8 @@
     "": {
       "name": "corysiebler.com",
       "dependencies": {
-        "@crsiebler/design-tokens": "file:vendor/design-system/crsiebler-design-tokens-0.3.0.tgz",
-        "@crsiebler/ui": "file:vendor/design-system/crsiebler-ui-0.4.0.tgz",
+        "@crsiebler/design-tokens": "file:vendor/design-system/crsiebler-design-tokens-0.2.0.tgz",
+        "@crsiebler/ui": "file:vendor/design-system/crsiebler-ui-0.3.0.tgz",
         "clsx": "2.1.1",
         "next": "16.5.3",
         "next-cloudinary": "7.1.1",
@@ -94,9 +94,9 @@
 
     "@cloudinary/url-gen": ["@cloudinary/url-gen@1.15.0", "", { "dependencies": { "@cloudinary/transformation-builder-sdk": "^1.10.0" } }, "sha512-bjU67eZxLUgoRy/Plli4TQio7q6P31OYqnEgXxeN9TKXrzr6h0DeEdIUhKI9gy3HkEBWXWWJIPh7j7gkOJPnyA=="],
 
-    "@crsiebler/design-tokens": ["@crsiebler/design-tokens@vendor/design-system/crsiebler-design-tokens-0.3.0.tgz", {}, "sha512-5eOV3RDVOPVeXrCKlhn4iHES9UPWwM5jmQiLAWk2MjRDTxGMV5u8kJy6ulRVTcbNO3f6bcB1rg1JGOdS33F3PQ=="],
+    "@crsiebler/design-tokens": ["@crsiebler/design-tokens@vendor/design-system/crsiebler-design-tokens-0.2.0.tgz", {}, "sha512-HM9E2IoS/gUsts5E3tBJjL0w8BuXbKMYmerWQEbMHT6sLm69EgY7Mgn3+SnyPR4xKggI2cqF9H3odG1b1Pg6KA=="],
 
-    "@crsiebler/ui": ["@crsiebler/ui@vendor/design-system/crsiebler-ui-0.4.0.tgz", { "peerDependencies": { "@crsiebler/design-tokens": "0.3.0", "react": "^19.1.0", "react-dom": "^19.1.0" } }, "sha512-1PO3CT+NBs1IPGG6gvoRwenj+vBYJ9+6oIoXunI5QSg+3evJbiIqu26qpgjdou5rdJcgNM4bQIjFX/yeDLFBfA=="],
+    "@crsiebler/ui": ["@crsiebler/ui@vendor/design-system/crsiebler-ui-0.3.0.tgz", { "peerDependencies": { "@crsiebler/design-tokens": "0.2.0", "react": "^19.1.0", "react-dom": "^19.1.0" } }, "sha512-Ujx2h+IyYDn93Up/VgscMdLxe9ROf3zogIA18W8dYBzVK8GUkwojhe9RoRGePBtTEa7r2p+QQrSkbb4h3VdNkw=="],
 
     "@dual-bundle/import-meta-resolve": ["@dual-bundle/import-meta-resolve@4.2.1", "", {}, "sha512-id+7YRUgoUX6CgV0DtuhirQWodeeA7Lf4i2x71JS/vtA5pRb/hIGWlw+G6MeXvsM+MXrz0VAydTGElX1rAfgPg=="],
 

@@ -7,12 +7,7 @@ export function ResumeContactSection() {
   return (
     <section className="flex flex-col gap-1 p-6 lg:flex-row" id="contact">
       <div className="flex grow flex-col">
-        <Text
-          component="p"
-          className="text-foreground"
-          variant="h2"
-          weight="light"
-        >
+        <Text component="p" className="text-accent" variant="h2" weight="light">
           Cory Siebler
         </Text>
         <Text component="p" className="text-muted font-light" variant="h5">

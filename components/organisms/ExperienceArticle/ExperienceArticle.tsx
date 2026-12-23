@@ -26,7 +26,7 @@ export function ExperienceArticle({
         {image}
         {href ? (
           <Link
-            className="text-foreground underline underline-offset-4 hover:decoration-2"
+            className="text-accent hover:underline"
             href={href}
             target="_blank"
             rel="noreferrer"

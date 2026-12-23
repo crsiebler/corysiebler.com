@@ -8,11 +8,7 @@ export default function ProjectNotFound() {
         <h1>This project isn’t in the archive.</h1>
         <p>Explore the selected work and earlier projects.</p>
       </header>
-      <Link
-        className="workspace-button"
-        data-variant="primary"
-        href="/portfolio"
-      >
+      <Link className="workspace-button" href="/portfolio">
         <span>Back to projects</span>
       </Link>
     </main>
