@@ -32,7 +32,7 @@ export function JumpToTop() {
   return (
     isVisible && (
       <button
-        className="bg-surface text-accent border-line fixed right-5 bottom-5 z-40 rounded-full border p-3"
+        className="bg-surface text-foreground border-line fixed right-5 bottom-5 z-40 rounded-full border p-3"
         type="button"
         aria-label="Back to top"
         data-testid="jump-to-top"

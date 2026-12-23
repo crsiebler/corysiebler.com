@@ -1,3 +1,4 @@
+import { ButtonLink } from '@crsiebler/ui';
 import Link from 'next/link';
 import { GitHubIcon } from '@/atoms/icons/GitHubIcon';
 import { LinkedInIcon } from '@/atoms/icons/LinkedInIcon';
@@ -33,13 +34,15 @@ export function HomeHeroSection() {
       </p>
       <p className="hero-description">{profileSummary}</p>
       <div className="hero-actions">
-        <Link className="workspace-button" href="/portfolio">
-          <span>
-            Explore my work <span aria-hidden="true">↗</span>
-          </span>
-        </Link>
-        <Link className="text-link" href="/resume">
-          View resume <span aria-hidden="true">→</span>
+        <ButtonLink
+          variant="primary"
+          className="workspace-button"
+          href={emailUrl}
+        >
+          Let’s talk <span aria-hidden="true">↗</span>
+        </ButtonLink>
+        <Link className="text-link" href="/portfolio">
+          Explore my work <span aria-hidden="true">→</span>
         </Link>
       </div>
       <SectionNavigation />
@@ -74,9 +77,9 @@ export function HomeHeroSection() {
             <XIcon size={22} />
           </span>
         </a>
-        <a href={emailUrl} className="mono-link">
-          Let’s talk <span aria-hidden="true">↗</span>
-        </a>
+        <Link className="mono-link" href="/resume">
+          View resume <span aria-hidden="true">→</span>
+        </Link>
       </div>
       <p className="hero-hiring">
         Want to hire me? Reach out to{' '}

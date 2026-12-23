@@ -36,3 +36,23 @@ test('portfolio light, dark and system fallback colors remain readable', () => {
     }
   }
 });
+
+test('only primary actions consume teal in every appearance', () => {
+  for (const palette of palettes) {
+    expect(contrastRatio(palette.text, palette.tint)).toBeGreaterThanOrEqual(
+      4.5,
+    );
+    for (const role of ['text', 'muted', 'control', 'tint', 'glow']) {
+      expect([palette.accent, palette.hover]).not.toContain(palette[role]);
+    }
+  }
+  const selectors = [
+    ...css.matchAll(
+      /([^{}]+)\{[^{}]*var\(--workspace-(?:accent|hover)\)[^{}]*\}/g,
+    ),
+  ].flatMap(([, selector]) => selector.trim().split(/,\s*(?![^()]*\))/));
+  expect(selectors.length).toBeGreaterThan(0);
+  for (const selector of selectors) {
+    expect(selector).toContain("[data-variant='primary']");
+  }
+});

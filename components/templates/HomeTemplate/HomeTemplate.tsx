@@ -113,7 +113,11 @@ export function HomeTemplate() {
             Let’s talk about your next project, an engineering challenge, or an
             opportunity to work together.
           </p>
-          <ButtonLink className="workspace-button" href={emailUrl}>
+          <ButtonLink
+            variant="primary"
+            className="workspace-button"
+            href={emailUrl}
+          >
             Get in touch <span aria-hidden="true">↗</span>
           </ButtonLink>
         </section>

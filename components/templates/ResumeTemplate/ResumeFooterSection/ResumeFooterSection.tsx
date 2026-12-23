@@ -22,7 +22,7 @@ function LinkItem({
       aria-label={accessibleLabel}
       target="_blank"
       rel="noopener noreferrer"
-      className="text-accent flex min-h-6 items-center gap-2 hover:underline"
+      className="text-foreground flex min-h-6 items-center gap-2 underline underline-offset-4 hover:decoration-2"
     >
       {Icon && (
         <span aria-hidden="true">
