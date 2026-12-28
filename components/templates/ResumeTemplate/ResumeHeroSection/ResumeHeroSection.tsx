@@ -1,4 +1,6 @@
+import { ButtonLink } from '@crsiebler/ui';
 import Link from 'next/link';
+import { careerSummary } from '@/features/profile/summaries';
 
 export function ResumeHeroSection() {
   return (
@@ -11,19 +13,16 @@ export function ResumeHeroSection() {
         <br />
         <em>ideas to implementation.</em>
       </h1>
-      <p>
-        Engineering, architecture, and delivery across aerospace, media,
-        financial services, and business platforms.
-      </p>
+      <p>{careerSummary}</p>
       <div className="hero-actions">
-        <a
+        <ButtonLink
           className="workspace-button"
           href="https://docs.google.com/document/d/1RqyY9j_5iwr4sg6hJGz0-6dbhUcQbUe6yhzmMff9g0Q/edit?usp=sharing"
           target="_blank"
           rel="noopener noreferrer"
         >
           Open resume <span aria-hidden="true">↗</span>
-        </a>
+        </ButtonLink>
         <Link className="text-link" href="/portfolio">
           Explore my work <span aria-hidden="true">→</span>
         </Link>

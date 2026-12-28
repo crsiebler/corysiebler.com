@@ -2,6 +2,9 @@
   "name": "corysiebler.com",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "26.x"
+  },
   "scripts": {
     "build": "next build",
     "dev": "next dev --turbopack",
@@ -10,48 +13,51 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "clsx": "^2.1.1",
-    "next": "16.4.1",
-    "next-cloudinary": "^6.17.5",
-    "react": "^19.2.6",
-    "react-dom": "^19.2.6",
-    "zustand": "^5.0.13"
+    "clsx": "2.1.1",
+    "next": "16.5.3",
+    "next-cloudinary": "7.1.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zustand": "5.1.0",
+    "@crsiebler/design-tokens": "file:vendor/design-system/crsiebler-design-tokens-0.2.0.tgz",
+    "@crsiebler/ui": "file:vendor/design-system/crsiebler-ui-0.3.0.tgz"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "^3.3.5",
-    "@eslint/js": "^9.39.4",
-    "@tailwindcss/postcss": "^4.3.0",
-    "@testing-library/react": "^16.3.2",
-    "@types/node": "^20.19.41",
-    "@types/react": "^19.2.17",
-    "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^4.7.0",
-    "baseline-browser-mapping": "^2.11.0",
-    "eslint": "^9.39.4",
-    "eslint-config-next": "16.4.1",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-import": "^2.32.0",
-    "eslint-plugin-jsx-a11y": "^6.10.2",
-    "eslint-plugin-prettier": "^5.5.5",
-    "eslint-plugin-react": "^7.37.5",
-    "eslint-plugin-react-hooks": "^5.2.0",
-    "husky": "^8.0.3",
-    "jsdom": "^26.1.0",
-    "lint-staged": "^15.5.2",
-    "pettier": "^1.1.0",
-    "postcss": "^8.5.23",
-    "prettier-plugin-tailwindcss": "^0.6.14",
-    "tailwindcss": "^4.3.0",
-    "typescript": "^5.9.3",
-    "typescript-eslint": "^8.59.4",
-    "vite": "^7.3.7",
-    "vite-tsconfig-paths": "^5.1.4",
-    "vitest": "^4.1.12"
+    "@eslint/eslintrc": "3.3.7",
+    "@eslint/js": "9.39.5",
+    "@tailwindcss/postcss": "4.3.5",
+    "@testing-library/react": "16.3.3",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "baseline-browser-mapping": "2.11.45",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.3",
+    "eslint-config-prettier": "10.2.0",
+    "eslint-plugin-import": "2.32.0",
+    "eslint-plugin-jsx-a11y": "6.10.2",
+    "eslint-plugin-prettier": "5.5.7",
+    "eslint-plugin-react": "7.37.5",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "husky": "9.1.7",
+    "jsdom": "31.3.0",
+    "lint-staged": "17.7.0",
+    "postcss": "8.5.35",
+    "prettier": "3.10.3",
+    "prettier-plugin-tailwindcss": "0.8.1",
+    "tailwindcss": "4.3.5",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.76.0",
+    "vite": "8.4.4",
+    "vite-tsconfig-paths": "6.1.1",
+    "vitest": "5.1.2"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx}": [
       "eslint --fix",
       "prettier --write"
     ]
-  }
+  },
+  "packageManager": "bun@1.5.0"
 }

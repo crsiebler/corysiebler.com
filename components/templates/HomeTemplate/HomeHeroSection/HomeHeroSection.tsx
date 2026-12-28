@@ -9,6 +9,7 @@ import {
   xHandle,
   xUrl,
 } from '@/constants/contact';
+import { profileSummary } from '@/features/profile/summaries';
 import { SectionNavigation } from '@/molecules/SectionNavigation/SectionNavigation';
 
 export function HomeHeroSection() {
@@ -30,13 +31,12 @@ export function HomeHeroSection() {
         <br />
         <span>Built for what comes next.</span>
       </p>
-      <p className="hero-description">
-        I connect architecture with execution — from mission-critical
-        infrastructure to products people use every day.
-      </p>
+      <p className="hero-description">{profileSummary}</p>
       <div className="hero-actions">
         <Link className="workspace-button" href="/portfolio">
-          Explore my work <span aria-hidden="true">↗</span>
+          <span>
+            Explore my work <span aria-hidden="true">↗</span>
+          </span>
         </Link>
         <Link className="text-link" href="/resume">
           View resume <span aria-hidden="true">→</span>

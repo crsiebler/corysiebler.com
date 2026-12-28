@@ -9,7 +9,7 @@ export default function ProjectNotFound() {
         <p>Explore the selected work and earlier projects.</p>
       </header>
       <Link className="workspace-button" href="/portfolio">
-        Back to projects
+        <span>Back to projects</span>
       </Link>
     </main>
   );

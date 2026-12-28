@@ -16,7 +16,6 @@
     "isolatedModules": true,
     "jsx": "react-jsx",
     "incremental": true,
-    "baseUrl": ".",
     "plugins": [
       {
         "name": "next"
@@ -24,19 +23,19 @@
     ],
     "paths": {
       "@/atoms/*": [
-        "components/atoms/*"
+        "./components/atoms/*"
       ],
       "@/molecules/*": [
-        "components/molecules/*"
+        "./components/molecules/*"
       ],
       "@/organisms/*": [
-        "components/organisms/*"
+        "./components/organisms/*"
       ],
       "@/templates/*": [
-        "components/templates/*"
+        "./components/templates/*"
       ],
       "@/lib/*": [
-        "lib/*"
+        "./lib/*"
       ],
       "@/*": [
         "./*"

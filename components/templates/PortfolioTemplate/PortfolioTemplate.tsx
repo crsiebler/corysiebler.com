@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { PortfolioProjectSection } from './PortfolioProjectSection';
+import { portfolioSummary } from '@/features/profile/summaries';
 import { FeaturedWork } from '@/organisms/FeaturedWork/FeaturedWork';
 
 export function PortfolioTemplate() {
@@ -14,10 +15,7 @@ export function PortfolioTemplate() {
           <br />
           <em>Across very different worlds.</em>
         </h1>
-        <p>
-          From space infrastructure to streaming and business platforms, a
-          selection of the systems and experiences I’ve helped bring to life.
-        </p>
+        <p>{portfolioSummary}</p>
         <Link href="/resume" className="text-link mt-6">
           View my experience <span aria-hidden="true">→</span>
         </Link>
